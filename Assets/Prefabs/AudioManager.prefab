@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &404585437729518033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6850825928635905413}
+  - component: {fileID: 7534911533740499364}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6850825928635905413
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 404585437729518033}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7534911533740499364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 404585437729518033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d6b5cacf05bc324bbdb5cd668eebea2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioMixer: {fileID: 0}
+  musicSource: {fileID: 0}
+  intenseMusicSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  loopSfxSource: {fileID: 0}
+  ambientMusic: {fileID: 8300000, guid: a11ee562825ff384895b397c91bafb9f, type: 3}
+  intenseMusic: {fileID: 8300000, guid: 0e04ee1792130a84da48b9db7e9aa5af, type: 3}
+  uiHoverClip: {fileID: 8300000, guid: 2c7a924a288fc9241857087dc294f9ab, type: 3}
+  uiClickClip: {fileID: 8300000, guid: 27054d5c0113d0d4bbb5eb02acd509c4, type: 3}
+  hackStartClip: {fileID: 8300000, guid: 4119959fd271f5c47a4ac1a15d512afc, type: 3}
+  hackLoopClip: {fileID: 8300000, guid: 4ab3c91d6b42f9e478efc90564eb772f, type: 3}
+  hackSuccessClip: {fileID: 8300000, guid: f2881acb38e13304793a4c4f624fdbbd, type: 3}
+  hackFailClip: {fileID: 8300000, guid: 4a0fcccf8873f0940b6b0413dec433cf, type: 3}
+  machineWakeClip: {fileID: 8300000, guid: d2820386311a0a8418619b6e6c0b9cb4, type: 3}
+  machineRevertClip: {fileID: 8300000, guid: 90d9f1eccfde01b4299d05a2fff19025, type: 3}
+  turretShootClip: {fileID: 8300000, guid: 0f4cfc6248854e2489278143b4644446, type: 3}
+  droneShootClip: {fileID: 8300000, guid: c8c61fcbe494d204ba7560a82ef1fac3, type: 3}
+  hitPlayerClip: {fileID: 8300000, guid: 72ef4b4ff93a057428a5600b00402f29, type: 3}
+  hitMachineClip: {fileID: 8300000, guid: 048bcc63a6a349a40bbd7a179d004984, type: 3}
+  machineDestroyClip: {fileID: 8300000, guid: ceb6841f41588cc478f96bbc386d2848, type: 3}
+  doorOpenClip: {fileID: 8300000, guid: af7f19c4f3d6f3b43bfaa64d145c9ece, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: a8492976620430e4e94f8ba94c87bb4f, type: 3}
+  pickupBatteryClip: {fileID: 8300000, guid: 65e820a44008b784d833902138d914ec, type: 3}
+  pickupLogClip: {fileID: 8300000, guid: f8e5ecd7cd139ac4eb9c0d126b660fc8, type: 3}
+  reactorStartClip: {fileID: 8300000, guid: 0d0780ceb84d034429283bd00dbb068c, type: 3}
+  victoryClip: {fileID: 8300000, guid: 2c230a3f473e00947b68783cedad1e12, type: 3}
+  gameoverClip: {fileID: 8300000, guid: 2da884134598aa845947513d53e3821f, type: 3}
+  dashClip: {fileID: 8300000, guid: 5121113d6e008204194846d9ccea2611, type: 3}

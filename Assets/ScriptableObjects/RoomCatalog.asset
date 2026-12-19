@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bebd73882ed61a84d8e8425dacdd766e, type: 3}
+  m_Name: RoomCatalog
+  m_EditorClassIdentifier: 
+  rooms:
+  - {fileID: 11400000, guid: a38ebec7e75f7724bace5ea11d4f0843, type: 2}
+  - {fileID: 11400000, guid: 2e3e0639f96a3334287f39a738724fad, type: 2}
+  - {fileID: 11400000, guid: 204402ce3e0355d43a1c4c408e7de1e8, type: 2}
+  - {fileID: 11400000, guid: 77e1feb2502c2234a9bddf15878e32d4, type: 2}
+  - {fileID: 11400000, guid: 28c17bba5d9d14b4b899df7ffbf838e2, type: 2}
+  - {fileID: 11400000, guid: 1f9657e6df4308f40b210d3b0094508b, type: 2}

@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f57caca05575824186327798bcb7293, type: 3}
+  m_Name: Room_05
+  m_EditorClassIdentifier: 
+  roomIndex: 4
+  sectionCode: SEC-05
+  roomName: Coolant Conduit
+  sceneName: Room_05
+  difficultyTag: CRITICAL
+  briefingNote: "CHAIN OVERRIDES CAREFULLY \u2014 WAIT FOR INFECTION DECAY"
+  parTime: 125
+  roomSize: {x: 32, y: 18}
+  playerSpawn: {x: -13.5, y: 0}
+  exitPosition: {x: 13.5, y: 0}
+  hasReactorCore: 0
+  reactorPosition: {x: 0, y: 0}
+  machines:
+  - machineType: 2
+    position: {x: -7, y: 0}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 1
+    patrolOffsets: []
+  - machineType: 3
+    position: {x: 3.5, y: 4.5}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets: []
+  - machineType: 0
+    position: {x: 3.5, y: -4.5}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets: []
+  - machineType: 1
+    position: {x: -3, y: 5.2}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets:
+    - {x: 0, y: 0}
+    - {x: 0, y: -10.4}
+  - machineType: 1
+    position: {x: 10.5, y: -4}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets:
+    - {x: 0, y: 0}
+    - {x: 0, y: 8}
+  - machineType: 2
+    position: {x: 8, y: 0}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 1
+    patrolOffsets: []
+  batteryCells:
+  - position: {x: -10.5, y: 6.2}
+  - position: {x: 0, y: -6.5}
+  dataLogs:
+  - logId: LOG_05
+    title: Evacuation Order
+    body: "17:19 \u2014 Helicopter lift-off complete. Reactor Core still online.
+      If the spore reaches the main grid, Mt. Kestrel goes dark forever."
+    position: {x: 0, y: 6.5}
+  walls:
+  - position: {x: -7, y: 5}
+    size: {x: 2, y: 8}
+    isCoverPillar: 0
+  - position: {x: -7, y: -5}
+    size: {x: 2, y: 8}
+    isCoverPillar: 0
+  - position: {x: 0, y: 0}
+    size: {x: 2.4, y: 6.5}
+    isCoverPillar: 1
+  - position: {x: 8, y: 5}
+    size: {x: 2, y: 8}
+    isCoverPillar: 0
+  - position: {x: 8, y: -5}
+    size: {x: 2, y: 8}
+    isCoverPillar: 0

@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f57caca05575824186327798bcb7293, type: 3}
+  m_Name: Room_03
+  m_EditorClassIdentifier: 
+  roomIndex: 2
+  sectionCode: SEC-03
+  roomName: Sub-Level Relay
+  sceneName: Room_03
+  difficultyTag: ELEVATED
+  briefingNote: "CHOOSE YOUR FLANK \u2014 HACKED TURRETS CLEAR CROSSFIRE"
+  parTime: 105
+  roomSize: {x: 30, y: 18}
+  playerSpawn: {x: -12.5, y: 0}
+  exitPosition: {x: 12.5, y: 0}
+  hasReactorCore: 0
+  reactorPosition: {x: 0, y: 0}
+  machines:
+  - machineType: 0
+    position: {x: -1.5, y: 2}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets: []
+  - machineType: 0
+    position: {x: -1.5, y: -2}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets: []
+  - machineType: 1
+    position: {x: 4, y: 5.8}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets:
+    - {x: 0, y: 0}
+    - {x: -6, y: 0}
+  - machineType: 1
+    position: {x: 4, y: -5.8}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 0
+    patrolOffsets:
+    - {x: 0, y: 0}
+    - {x: -6, y: 0}
+  - machineType: 2
+    position: {x: 8, y: 0}
+    initialRotation: 0
+    startDormant: 0
+    doorVertical: 1
+    patrolOffsets: []
+  batteryCells:
+  - position: {x: -9, y: 6}
+  - position: {x: 4, y: 0}
+  dataLogs:
+  - logId: LOG_03
+    title: Containment Failure
+    body: "12:05 \u2014 Bulkhead seals locked down automatically, trapping automated
+      sentries inside. Manual override is the only route to the core."
+    position: {x: 2, y: 6.8}
+  walls:
+  - position: {x: -6, y: 0}
+    size: {x: 2, y: 5}
+    isCoverPillar: 1
+  - position: {x: 0, y: 4.5}
+    size: {x: 4, y: 2}
+    isCoverPillar: 1
+  - position: {x: 0, y: -4.5}
+    size: {x: 4, y: 2}
+    isCoverPillar: 1
+  - position: {x: 8, y: 5}
+    size: {x: 2, y: 8}
+    isCoverPillar: 0
+  - position: {x: 8, y: -5}
+    size: {x: 2, y: 8}
+    isCoverPillar: 0
